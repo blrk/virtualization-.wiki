@@ -4,5 +4,11 @@
 ![](https://github.com/blrk/virtualization-/blob/master/img/login1.png)
 * Then the login page appears
 ![](https://github.com/blrk/virtualization-/blob/master/img/login2.png) 
+* Select the link Sign up now if you don't have an account
+* It will take you to the registration page
+* Enter your official email as shown below. If you have an account it will show you "Email address is already registered. Enter a different email address" if already registered else walk through the registration steps.
+* ![](https://github.com/blrk/virtualization-/blob/master/img/login3.png)
+
+
 
 
