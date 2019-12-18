@@ -16,6 +16,13 @@
 * scroll down to the bottom of the page and click the option "VMware Hands-on Labs" it will take you to the following URL [catalog](https://labs.hol.vmware.com/HOL/catalogs/catalog/)
 * In the "ALL Labs" left pane scroll down and choose the option "Software Defined Data Center" and click it. A list of labs will be loaded. In that choose "HOL-2010-01-SDC - Virtualization 101: Introduction to vSphere" and enroll for it. 
 ![](https://github.com/blrk/virtualization-/blob/master/img/login7.png)
+* click on the "ENROLL" button. After clicking the enroll button it may ask you to enter the username and password. In that step choose the "register" option and supply the necessary info. Note: Ensure that you have logged in before enrolling the login option exists on the top of the page. 
+* then you will receive an email from VMware. 
+* verify your account using the link supplied in the mail. You may asked update the security questions. 
+* Once you are successfully enrolled you get the following screen. 
+![](https://github.com/blrk/virtualization-/blob/master/img/login8.png) 
+* Click on "START THIS LAB" button and continue with the instructions
+* Enjoy Learning ! 
 
 
 
